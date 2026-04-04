@@ -222,12 +222,12 @@ The plugin patches `my_git_formatter` (the recommended customization point in p1
 
 ## Uninstall
 
-**1.** Remove `gitbutler-omz` from the plugins list in `~/.zshrc`.
+**1.** Remove `gitbutler` from the plugins list in `~/.zshrc`.
 
 **2.** Delete the plugin directory:
 
 ```zsh
-rm -rf ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/gitbutler-omz
+rm -rf ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/gitbutler
 ```
 
 **3.** Reload your shell:
