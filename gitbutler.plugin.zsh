@@ -27,15 +27,17 @@ alias bsh='but show'             # Show details of a commit or branch
 alias bb='but branch'            # List branches
 alias bbl='but branch list'      # List all branches with search
 alias bbn='but branch new'       # Create a new parallel branch
-alias bbns='but branch new --anchor'  # Create a new stacked branch
+alias bbns='but branch new --anchor'  # Create a new stacked 
+alias bbr='but branch reword'    # Rename a branch name
 alias bbd='but branch delete'    # Delete a branch
 alias bbm='but branch move'      # Move/restack a branch
+alias bbs='but branch show'      # Show commits ahead of base for a specific branch
 alias bba='but apply'            # Apply a branch to the workspace
 alias bbua='but unapply'         # Unapply a branch from the workspace
 
 # Committing
 alias bcm='but commit -m'        # Commit with a message
-alias bca='but commit --ai'      # Commit with AI-generated message
+alias bcai='but commit --ai'      # Commit with AI-generated message
 alias bcc='but commit -c'        # Create a new branch and commit to it
 alias bco='but commit --only'    # Commit only already-staged changes
 alias bsg='but stage'            # Stage a file or hunk to a branch
